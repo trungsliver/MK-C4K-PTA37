@@ -28,6 +28,9 @@ class Human:
         print(f'Gender: {self.gender}')
         print(f'=======================')
 
+    def sing(self, song:str):
+        print(f'{self.name} is singing {song}')
+
 # Khai báo đối tượng cụ thể (object)
 human1 = Human('Việt Cường', 12, 'male')
 human2 = Human('Lê Khương', 13, 'male')
@@ -40,3 +43,7 @@ print('Tên của human2:', human2.name)
 # Sử dụng phương thức
 human1.display_info()
 human2.display_info()
+
+# Phương thức hát
+human1.sing('No flaws')
+human2.sing('Gì cũng được')
