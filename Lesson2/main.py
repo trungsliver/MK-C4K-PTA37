@@ -35,3 +35,34 @@ print(f"Chu vi hình chữ nhật: {rectangle_2.perimeter()}")
             # withdraw(amount): rút tiền từ tài khoản
             # display_balance(): hiển thị số dư tài khoản
             # (amount: số tiền nạp/rút theo đơn vị $)
+
+# Khởi tạo bank account
+account_1 = oop.BankAccount('999999', 'Duy Khôi', 1000)
+while True:
+    print(f'\n====== Bank Account Menu ======')
+    print(f'1. Hiển thị số dư tài khoản')
+    print(f'2. Nạp tiền vào tài khoản')
+    print(f'3. Rút tiền từ tài khoản')
+    print(f'4. Thoát')
+    print(f'================================')
+    choice = input("Chọn một tùy chọn (1-4): ")
+
+    if choice == '1':
+        account_1.display_balance()
+    elif choice == '2':
+        try:
+            amount = float(input("Nhập số tiền nạp: "))
+            account_1.deposit(amount)
+        except ValueError:
+            print("Vui lòng nhập một số hợp lệ.")
+    elif choice == '3':
+        try:
+            amount = float(input("Nhập số tiền rút: "))
+            account_1.withdraw(amount)
+        except ValueError:
+            print("Vui lòng nhập một số hợp lệ.")
+    elif choice == '4':
+        print("Thoát khỏi chương trình.")
+        break
+    else:
+        print("Lựa chọn không hợp lệ. Vui lòng chọn lại.")

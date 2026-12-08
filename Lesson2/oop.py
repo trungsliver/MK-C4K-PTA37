@@ -34,3 +34,42 @@ class Rectangle:
     # Phương thức tính chu vi
     def perimeter(self):
         return 2 * (self.length + self.width)
+
+# Bài 3:
+class BankAccount:
+    # Hàm khởi tạo
+    def __init__(self, account_number, owner, balance=0):
+        self.account_number = account_number
+        self.owner = owner
+        self.balance = balance
+
+    # Hiển thị thông tin tài khoản
+    def display_balance(self):
+        print(f"\n====== Bank Account Information ======")
+        print(f"Account Number: {self.account_number}")
+        print(f"Owner: {self.owner}")
+        print(f"Balance: ${self.balance:.2f}")
+        print(f"======================================")
+
+    # Phương thức nạp tiền
+    def deposit(self, amount):
+        # Số tiền nạp phải là số dương
+        if amount > 0:
+            self.balance += amount
+            print(f"{self.owner} đã nạp ${amount:.2f}")
+            print(f"Số dư hiện tại: ${self.balance:.2f}")
+        else:
+            print("Số tiền nạp phải là số dương.")
+
+    # Phương thức rút tiền
+    def withdraw(self, amount):
+        # Số tiền rút phải là số dương và không vượt quá số dư
+        if amount > 0:
+            if amount <= self.balance:
+                self.balance -= amount
+                print(f"{self.owner} đã rút ${amount:.2f}")
+                print(f"Số dư hiện tại: ${self.balance:.2f}")
+            else:
+                print("Số dư không đủ để thực hiện giao dịch.")
+        else:
+            print("Số tiền rút phải là số dương.")
