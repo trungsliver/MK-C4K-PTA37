@@ -18,6 +18,13 @@ animal_3.eat('dorayaki')
 # Bài 2: Tạo lớp Rectangle với các thuộc tính: length, width.  
 # Tạo phương thức tính diện tích và chu vi của hình chữ nhật. 
 # Test ở file main.py: tạo đối tượng, tính chu vi, diện tích.
+rectangle_1 = oop.Rectangle(5, 3)
+print(f"Diện tích hình chữ nhật: {rectangle_1.area()}")
+print(f"Chu vi hình chữ nhật: {rectangle_1.perimeter()}")
+
+rectangle_2 = oop.Rectangle(10, 4)
+print(f"Diện tích hình chữ nhật: {rectangle_2.area()}")
+print(f"Chu vi hình chữ nhật: {rectangle_2.perimeter()}")
 
 # Bài 3: Tạo lớp BankAccount với các thuộc tính: 
             # account_number: số tài khoản 

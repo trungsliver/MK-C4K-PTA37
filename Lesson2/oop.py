@@ -19,3 +19,18 @@ class Animal:
     # Phương thức ăn
     def eat(self, food):
         print(f"{self.name} is eating {food}.")
+
+# Bài 2:
+class Rectangle:
+    # Hàm khởi tạo
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+
+    # Phương thức tính diện tích
+    def area(self):
+        return self.length * self.width
+
+    # Phương thức tính chu vi
+    def perimeter(self):
+        return 2 * (self.length + self.width)
