@@ -64,3 +64,38 @@ class Student(Human):
                 self.display_info()
         except:
             print('Tuổi phải là số nguyên dương!')
+
+# ============== LUYỆN TẬP ==============
+class Animal:
+    def __init__(self, name, species):
+        self.name = name
+        self.species = species
+
+    def display_info(self):
+        print("\n===== ANIMAL INFO =====")
+        print(f"Name (tên): {self.name}")
+        print(f"Species (loài): {self.species}")
+        print("======================\n")
+
+    def eat(self, food):
+        print(f"{self.name} is eating {food}")
+
+
+class Dog(Animal):
+    def __init__(self, name, species, breed):
+        # Kế thừa thuộc tính từ lớp cha Animal
+        super().__init__(name, species)
+        # Thêm thuộc tính riêng của lớp Dog
+        self.breed = breed
+
+    # Ghi đè phương thức display_info từ lớp cha Animal
+    def display_info(self):
+        print("\n===== DOG INFO =====")
+        print(f"Name (tên): {self.name}")
+        print(f"Species (loài): {self.species}")
+        print(f"Breed (giống): {self.breed}")
+        print("======================\n")
+
+    # Phương thức mới cho lớp Dog
+    def bark(self):
+        print(f"{self.name} is barking: Woof! Woof!")
