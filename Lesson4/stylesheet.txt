@@ -1,0 +1,10 @@
+/* Màu chữ */
+color: white;
+/* Màu nền */
+background-color: rgb(150, 20, 20);
+/* In dậm */
+font-weight: bold;
+/* Viền: kích thước - kiểu - màu */
+border: 1px solid black;
+/* Bo góc */
+border-radius: 15px;
