@@ -1,0 +1,9 @@
+Làm bài trên Denise
+
+Lưu ý thời hạn nộp bài (1h kể từ khi ấn bắt đầu)
+
+# Quy tắc đặt tên folder: [Lớp]_[Hoten]_CP1
+# Ví dụ: PTA37_DucTrung_CP1
+
+Việt Cường: 2
+Khương: 1
